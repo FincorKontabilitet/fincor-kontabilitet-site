@@ -22,9 +22,9 @@ export const site = {
     { label: 'Shërbimet', href: '/#sherbimet' },
     { label: 'Rreth nesh', href: '/#rreth-nesh' },
     { label: 'Si punojmë', href: '/#si-punojme' },
-    { label: 'Paketat', href: '/#paketat' },
-    { label: 'Pyetje', href: '/#pyetje' },
+    { label: 'Paketat', href: '/#paketat' },    { label: 'Pyetje', href: '/#pyetje' },
     { label: 'Kontakt', href: '/#kontakt' },
+    { label: 'Blog', href: '/blog' },
   ],
   // Teksti i dhënë nga zyra – mos e ndryshoni pa miratimin e saj.
   about: {
